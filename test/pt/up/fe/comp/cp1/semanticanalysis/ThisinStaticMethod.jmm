@@ -1,0 +1,13 @@
+class ThisinStaticMethod {
+
+    public static void main(String[] args) {
+        int b;
+        b = this.foo();
+    }
+
+    public int foo() {
+        int a;
+        a = 10;
+        return a;
+    }
+}

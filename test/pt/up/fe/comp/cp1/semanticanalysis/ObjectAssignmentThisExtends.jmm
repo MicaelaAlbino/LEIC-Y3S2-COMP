@@ -1,0 +1,17 @@
+import B;
+
+class ObjectAssignmentThisExtends extends B {
+
+    public static void main(String[] args) {
+
+    }
+
+    public ObjectAssignmentThisExtends foo() {
+        ObjectAssignmentThisExtends a;
+        B b;
+
+        b = this;
+
+        return a;
+    }
+}

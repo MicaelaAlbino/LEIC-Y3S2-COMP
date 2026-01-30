@@ -1,0 +1,17 @@
+import B;
+
+class assignWithUndeclaredMethod {
+
+    public static void main(String[] args) {
+
+    }
+
+    public boolean foo() {
+        boolean a;
+        B b;
+
+        a = b.bar();
+
+        return a;
+    }
+}

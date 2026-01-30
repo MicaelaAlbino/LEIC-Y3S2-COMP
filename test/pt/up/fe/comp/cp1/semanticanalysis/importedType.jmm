@@ -1,0 +1,9 @@
+import a.RandomType;
+
+class importedType {
+
+    public static void main(String[] args) {
+        RandomType b;
+    }
+
+}

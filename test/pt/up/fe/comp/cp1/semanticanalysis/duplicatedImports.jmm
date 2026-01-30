@@ -1,0 +1,10 @@
+import a.RandomType;
+import b.c.d.e.f.g.RandomType;
+
+class duplicatedImports {
+
+    public static void main(String[] args) {
+        RandomType b;
+    }
+
+}

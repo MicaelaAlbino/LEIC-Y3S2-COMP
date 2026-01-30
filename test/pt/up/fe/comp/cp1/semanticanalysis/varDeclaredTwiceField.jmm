@@ -1,0 +1,10 @@
+class varDeclaredTwiceField {
+
+    int a;
+    varDeclaredTwiceField a;
+
+    public static void main(String[] args) {
+
+    }
+
+}

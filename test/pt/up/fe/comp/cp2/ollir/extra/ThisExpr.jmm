@@ -1,0 +1,7 @@
+class ThisExprTest {
+    public int test() {
+        ThisExprTest obj;
+        obj = this;
+        return 0;
+    }
+}

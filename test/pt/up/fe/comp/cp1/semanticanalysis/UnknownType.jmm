@@ -1,0 +1,7 @@
+class UnknownType {
+
+    public static void main(String[] args) {
+        RandomType b;
+    }
+
+}

@@ -1,0 +1,11 @@
+class methodWithoutReturn {
+
+     public static void main(String[] args) {
+
+     }
+
+     int bar() {
+         int x;
+     }
+
+}

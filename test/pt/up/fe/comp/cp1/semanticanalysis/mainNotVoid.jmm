@@ -1,0 +1,11 @@
+class mainNotVoid {
+
+     public static int main(String[] args) {
+
+     }
+
+     void bar() {
+         int x;
+     }
+
+}

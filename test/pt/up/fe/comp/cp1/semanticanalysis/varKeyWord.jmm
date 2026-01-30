@@ -1,0 +1,8 @@
+class varKeyWord {
+
+     public static void main(String[] args) {
+     int if;
+     if = 10;
+     }
+
+}

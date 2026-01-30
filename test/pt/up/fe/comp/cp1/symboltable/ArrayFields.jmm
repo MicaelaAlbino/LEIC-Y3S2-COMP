@@ -1,0 +1,7 @@
+class ArrayFields {
+    int[] numbers;
+    boolean[] flags;
+
+    public static void main(String[] args) {
+    }
+}

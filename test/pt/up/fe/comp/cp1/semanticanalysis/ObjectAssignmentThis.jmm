@@ -1,0 +1,15 @@
+class ObjectAssignmentThis {
+
+    public static void main(String[] args) {
+
+    }
+
+    public ObjectAssignmentThis foo() {
+        ObjectAssignmentThis a;
+
+        a = this;
+
+        return a;
+    }
+
+}

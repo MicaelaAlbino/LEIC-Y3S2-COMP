@@ -1,0 +1,8 @@
+class voidTypeField {
+     void x;
+
+     public static void main(String[] args) {
+
+     }
+
+}

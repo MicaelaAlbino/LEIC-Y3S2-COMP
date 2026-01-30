@@ -1,0 +1,20 @@
+class compatibleVarArgumentsArray {
+
+    public static void main(String[] args) {
+
+    }
+
+    public int foo(int a, int... b) {
+        return a + 1;
+    }
+
+    public int bar() {
+        compatibleVarArgumentsArray a;
+        int b;
+
+        a = new compatibleVarArgumentsArray();
+        b = 1;
+
+        return a.foo(b, [1, 2, 3]);
+    }
+}

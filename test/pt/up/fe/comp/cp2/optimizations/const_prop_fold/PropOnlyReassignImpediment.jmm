@@ -1,0 +1,14 @@
+class A {
+
+    public void foo(int args) {
+        boolean a;
+        boolean c;
+        a = true;
+        c = false;
+        c = a && true;
+        c = (!a && !c);
+    }
+
+
+
+}

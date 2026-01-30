@@ -1,0 +1,9 @@
+class duplicatedMethodParameters {
+
+	public int foo(int a, int[] a) {
+		int result;
+        result = a;
+		return result;
+	}
+
+}
